@@ -1,0 +1,303 @@
+{
+  "totalRequests": 170,
+  "models": {
+    "claude": {
+      "totalCalls": 6,
+      "successfulCalls": 0,
+      "failedCalls": 6,
+      "averageResponseTime": 733,
+      "lastUsed": "2025-09-19T14:00:14.802Z",
+      "errors": [
+        {
+          "message": "Claude API error: 400 - Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+          "timestamp": "2025-09-19T14:00:14.802Z"
+        },
+        {
+          "message": "Claude API error: 400 - Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+          "timestamp": "2025-09-19T14:00:14.798Z"
+        },
+        {
+          "message": "Claude API error: 400 - Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+          "timestamp": "2025-09-12T20:12:35.473Z"
+        },
+        {
+          "message": "Claude API error: 400 - Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+          "timestamp": "2025-09-12T20:12:35.471Z"
+        },
+        {
+          "message": "Claude API error: 400 - Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+          "timestamp": "2025-09-12T20:05:30.906Z"
+        },
+        {
+          "message": "Claude API error: 400 - Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+          "timestamp": "2025-09-12T20:05:30.903Z"
+        }
+      ]
+    },
+    "chatgpt": {
+      "totalCalls": 10,
+      "successfulCalls": 0,
+      "failedCalls": 10,
+      "averageResponseTime": 1046,
+      "lastUsed": "2025-09-20T09:53:04.551Z",
+      "errors": [
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors. (Quota exceeded - please check your billing)",
+          "timestamp": "2025-09-20T09:53:04.551Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors. (Quota exceeded - please check your billing)",
+          "timestamp": "2025-09-20T09:53:04.547Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors. (Quota exceeded - please check your billing)",
+          "timestamp": "2025-09-19T14:12:33.260Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors. (Quota exceeded - please check your billing)",
+          "timestamp": "2025-09-19T14:12:33.255Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors. (Quota exceeded - please check your billing)",
+          "timestamp": "2025-09-19T13:56:42.105Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors. (Quota exceeded - please check your billing)",
+          "timestamp": "2025-09-19T13:56:42.103Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+          "timestamp": "2025-09-12T20:12:35.784Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+          "timestamp": "2025-09-12T20:12:35.780Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+          "timestamp": "2025-09-12T20:05:31.541Z"
+        },
+        {
+          "message": "ChatGPT API error: 429 - You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+          "timestamp": "2025-09-12T20:05:31.538Z"
+        }
+      ]
+    },
+    "gemini": {
+      "totalCalls": 71,
+      "successfulCalls": 58,
+      "failedCalls": 13,
+      "averageResponseTime": 2896,
+      "lastUsed": "2025-09-20T10:04:07.400Z",
+      "errors": [
+        {
+          "message": "API key not configured. Please add GOOGLE_API_KEY to environment variables.",
+          "timestamp": "2025-09-19T13:50:57.236Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:31:58.819Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:31:58.815Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:24:34.919Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:24:34.916Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:19:56.720Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:19:56.714Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:13:59.357Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T12:13:59.354Z"
+        },
+        {
+          "message": "Gemini API error: 503 - The model is overloaded. Please try again later.",
+          "timestamp": "2025-09-18T11:49:06.418Z"
+        }
+      ]
+    },
+    "llama": {
+      "totalCalls": 4,
+      "successfulCalls": 0,
+      "failedCalls": 4,
+      "averageResponseTime": 2081,
+      "lastUsed": "2025-09-12T20:12:36.051Z",
+      "errors": [
+        {
+          "message": "Llama API error: 402 - Unknown error",
+          "timestamp": "2025-09-12T20:12:36.051Z"
+        },
+        {
+          "message": "Llama API error: 402 - Unknown error",
+          "timestamp": "2025-09-12T20:12:36.049Z"
+        },
+        {
+          "message": "Llama API error: 402 - Unknown error",
+          "timestamp": "2025-09-12T20:05:32.821Z"
+        },
+        {
+          "message": "Llama API error: 402 - Unknown error",
+          "timestamp": "2025-09-12T20:05:32.818Z"
+        }
+      ]
+    },
+    "deepseek": {
+      "totalCalls": 79,
+      "successfulCalls": 69,
+      "failedCalls": 10,
+      "averageResponseTime": 16953,
+      "lastUsed": "2025-09-20T11:20:02.744Z",
+      "errors": [
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-20T11:20:02.744Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-20T11:20:02.740Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-20T09:53:04.538Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-19T14:12:33.323Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-19T14:12:33.321Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-19T14:00:14.840Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-19T14:00:14.835Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-19T13:56:41.696Z"
+        },
+        {
+          "message": "DeepSeek API error: 401 - Authentication Fails, Your api key: ****aa60 is invalid (Invalid API key - please check your credentials)",
+          "timestamp": "2025-09-19T13:56:41.691Z"
+        },
+        {
+          "message": "API key not configured. Please add DEEPSEEK_API_KEY to environment variables.",
+          "timestamp": "2025-09-19T13:41:15.138Z"
+        }
+      ]
+    }
+  },
+  "dailyStats": {
+    "2025-09-12": {
+      "totalRequests": 57,
+      "models": {
+        "claude": {
+          "requests": 4,
+          "success": 0,
+          "failed": 4
+        },
+        "chatgpt": {
+          "requests": 4,
+          "success": 0,
+          "failed": 4
+        },
+        "gemini": {
+          "requests": 23,
+          "success": 21,
+          "failed": 2
+        },
+        "llama": {
+          "requests": 4,
+          "success": 0,
+          "failed": 4
+        },
+        "deepseek": {
+          "requests": 22,
+          "success": 22,
+          "failed": 0
+        }
+      }
+    },
+    "2025-09-18": {
+      "totalRequests": 73,
+      "models": {
+        "gemini": {
+          "requests": 39,
+          "success": 29,
+          "failed": 10
+        },
+        "deepseek": {
+          "requests": 34,
+          "success": 34,
+          "failed": 0
+        }
+      }
+    },
+    "2025-09-19": {
+      "totalRequests": 29,
+      "models": {
+        "deepseek": {
+          "requests": 15,
+          "success": 8,
+          "failed": 7
+        },
+        "gemini": {
+          "requests": 8,
+          "success": 7,
+          "failed": 1
+        },
+        "chatgpt": {
+          "requests": 4,
+          "success": 0,
+          "failed": 4
+        },
+        "claude": {
+          "requests": 2,
+          "success": 0,
+          "failed": 2
+        }
+      }
+    },
+    "2025-09-20": {
+      "totalRequests": 11,
+      "models": {
+        "deepseek": {
+          "requests": 8,
+          "success": 5,
+          "failed": 3
+        },
+        "chatgpt": {
+          "requests": 2,
+          "success": 0,
+          "failed": 2
+        },
+        "gemini": {
+          "requests": 1,
+          "success": 1,
+          "failed": 0
+        }
+      }
+    }
+  },
+  "lastUpdated": "2025-09-20T11:20:02.744Z"
+}

@@ -1,0 +1,24 @@
+{
+  "admins": [
+    {
+      "id": "2b9ebd5c9e35802d90c907fe6cc35b78",
+      "username": "admin",
+      "email": "a.abdulrahman@outlook.com",
+      "passwordHash": "b5a4f75d5738ace1c528bb975a01eeaf:f407098fa23ad332170cb98d076684148329a140306e3c21a50684470be0f62b6b570f68f7ef3f0e9197c6680ce8437b2f6c393370426b13f36502bc745d1b1a",
+      "role": "super_admin",
+      "isActive": true,
+      "lastLogin": "2025-09-12T20:04:02.275Z",
+      "loginAttempts": 0,
+      "lockedUntil": null,
+      "createdAt": "2025-09-12T15:22:37.211Z",
+      "updatedAt": "2025-09-12T20:04:02.275Z"
+    }
+  ],
+  "settings": {
+    "requiresSetup": false,
+    "jwtSecret": "99e323d40557893b8a050b92510dd99b8c14eb63f749ef634bd62841d8c12bc0da956dc4366375de881061de41e89d8d0406f2949b79de9e548d6711dc2e09e5",
+    "sessionTimeout": 3600000,
+    "maxLoginAttempts": 5,
+    "lockoutDuration": 900000
+  }
+}
